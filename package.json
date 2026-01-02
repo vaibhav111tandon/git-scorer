@@ -1,0 +1,11 @@
+{
+  "name": "git-scorer",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "git-scorer": "./index.js"
+  },
+  "dependencies": {
+    "yargs": "^17.7.2"
+  }
+}
